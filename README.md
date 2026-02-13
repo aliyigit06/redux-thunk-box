@@ -1,17 +1,43 @@
-# React + Vite
+# 🍔 Food Basket App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a restaurant-based food basket project where users can browse restaurants and their products, view product details, and manage their shopping cart with live price tracking. The project is built using **React + Vite**, and uses **Redux Thunk** to handle asynchronous API requests via a custom `server.js`.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- List all restaurants and their associated products  
+- View detailed information about restaurants and individual food items  
+- Add or remove products from the cart  
+- Real-time cart updates: total quantity & total price  
+- Centralized state management using **Redux & Thunk**  
+- API communication handled through `server.js` with **json-server**  
+- Clean UI built with **Tailwind CSS**  
+- Routing between pages with **React Router**  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ Backend API
+All data interactions are handled via a custom backend simulated with **json-server** and customized through a local `server.js` file to serve RESTful endpoints.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# redux-thunk-box
+## 🛠️ Technologies Used
+
+### 💻 Frontend
+- React  
+- Vite  
+- Tailwind CSS  
+- React Icons  
+- React Router DOM  
+- Redux / React Redux / Redux Thunk  
+- Axios  
+- UUID  
+
+### 🖥️ Backend / API
+- json-server  
+- Custom server logic: `server.js`  
+
+---
+
+## 📺 Demo
+![Food Basket App Demo](redux-thunk-box.gif)
